@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt a Rezervace | La Bohème</title>
+    <meta name="description" content="Rezervujte si stůl v La Bohème. Najdete nás na adrese Dlouhá 14, Praha 1.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d4af37' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 22h8'/%3E%3Cpath d='M7 10h10'/%3E%3Cpath d='M12 15v7'/%3E%3Cpath d='M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5z'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">LA BOHÈME</a>
+        <button class="mobile-menu-btn">☰</button>
+        <nav class="nav-links">
+            <a href="index.html">Domů</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">O nás</a>
+            <a href="contact.html" class="active">Kontakt</a>
+            <a href="#rezervace" class="btn-outline" style="padding: 0.5rem 1rem;">Rezervace</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero contact-hero">
+            <div class="hero-content">
+                <h1>Kontaktujte nás</h1>
+                <p>Jsme tu pro vás. Rezervujte si svůj stůl ještě dnes.</p>
+            </div>
+        </section>
+
+        <section id="rezervace" class="fade-in-section">
+            <h2 class="section-title">Rezervace stolu</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Děkujeme, vaše rezervace byla odeslána! Potvrdíme vám ji emailem.');">
+                    <div class="form-row">
+                        <input type="text" placeholder="Vaše jméno a příjmení" required>
+                        <input type="email" placeholder="Váš e-mail" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="tel" placeholder="Telefonní číslo" required>
+                        <select required>
+                            <option value="" disabled selected>Počet osob</option>
+                            <option value="1">1 osoba</option>
+                            <option value="2">2 osoby</option>
+                            <option value="3">3 osoby</option>
+                            <option value="4">4 osoby</option>
+                            <option value="5">5 osob</option>
+                            <option value="6+">6 a více osob (skupina)</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <input type="date" required>
+                        <input type="time" required>
+                    </div>
+                    <textarea placeholder="Speciální požadavky (alergie, oslava narozenin, atd.)"></textarea>
+                    <button type="submit" class="btn-primary" style="align-self: center; margin-top: 1rem;">Potvrdit rezervaci</button>
+                </form>
+            </div>
+        </section>
+        
+        <section class="fade-in-section" style="background: var(--card-bg); padding: 0;">
+            <div style="display: flex; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px; padding: 4rem 5%;">
+                    <h3 style="color: var(--accent-color); margin-bottom: 1.5rem; font-family: 'Playfair Display', serif; font-size: 2rem;">Kde nás najdete</h3>
+                    <p style="margin-bottom: 0.5rem; font-size: 1.1rem;"><strong>La Bohème Restaurant</strong></p>
+                    <p style="margin-bottom: 0.5rem; color: #ccc;">Dlouhá 14</p>
+                    <p style="margin-bottom: 1.5rem; color: #ccc;">110 00 Praha 1</p>
+                    
+                    <p style="margin-bottom: 0.5rem;"><strong>E-mail:</strong> rezervace@laboheme-prague.cz</p>
+                    <p style="margin-bottom: 2rem;"><strong>Telefon:</strong> +420 222 333 444</p>
+
+                    <h3 style="color: var(--accent-color); margin-bottom: 1rem; font-family: 'Playfair Display', serif; font-size: 1.5rem;">Otevírací doba</h3>
+                    <p style="color: #ccc;">Po - Čt: 11:30 - 23:00</p>
+                    <p style="color: #ccc;">Pá - So: 11:30 - 00:00</p>
+                    <p style="color: #ccc;">Ne: 11:30 - 22:00</p>
+                </div>
+                <div style="flex: 1; min-width: 300px;" class="map-container">
+                    <iframe src="https://maps.google.com/maps?q=Dlouhá%2014,%20Praha&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="logo">LA BOHÈME</div>
+        <p>&copy; 2026 Restaurace La Bohème. Všechna práva vyhrazena.</p>
+        <div class="venvio-footer">Vytvořilo <a href="#">Venvio</a></div>
+    </footer>
+
+    <!-- Cookie Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-text">
+            Tento web používá soubory cookies k zajištění co nejlepšího uživatelského zážitku. Používáním souhlasíte s našimi podmínkami.
+        </div>
+        <div class="cookie-buttons">
+            <button id="decline-cookies" class="btn-outline" style="padding: 0.5rem 1rem;">Odmítnout</button>
+            <button id="accept-cookies" class="btn-primary" style="padding: 0.5rem 1rem;">Přijmout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
